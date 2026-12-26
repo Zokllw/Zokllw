@@ -1,3 +1,3 @@
 # Hello, I'm Zokllw...
 
-![Frame 11](https://raw.githubusercontent.com/Zokllw/Zokllw/main/Frame%2016.png)
+![Frame 11](https://raw.githubusercontent.com/Zokllw/Zokllw/main/Frame%2017.png)
